@@ -1,0 +1,32 @@
+[submodule "src/isaac_ros_common"]
+	path = src/isaac_ros_common
+	url = https://github.com/NVIDIA-ISAAC-ROS/isaac_ros_common.git
+	branch = release-3.2
+[submodule "src/husarion_rosbotxl/dynamixel_hardware_interface"]
+	path = src/husarion_rosbotxl/dynamixel_hardware_interface
+	url = https://github.com/ROBOTIS-GIT/dynamixel_hardware_interface.git
+	branch = humble
+[submodule "src/husarion_rosbotxl/husarion_components_description"]
+	path = src/husarion_rosbotxl/husarion_components_description
+	url = https://github.com/husarion/husarion_components_description.git
+[submodule "src/husarion_rosbotxl/husarion_controllers"]
+	path = src/husarion_rosbotxl/husarion_controllers
+	url = https://github.com/husarion/husarion_controllers.git
+[submodule "src/husarion_rosbotxl/husarion_gz_worlds"]
+	path = src/husarion_rosbotxl/husarion_gz_worlds
+	url = https://github.com/husarion/husarion_gz_worlds.git
+[submodule "src/husarion_rosbotxl/micro-ROS-agent"]
+	path = src/husarion_rosbotxl/micro-ROS-agent
+	url = https://github.com/micro-ROS/micro-ROS-Agent.git
+	branch = humble
+[submodule "src/husarion_rosbotxl/open_manipulator_x"]
+	path = src/husarion_rosbotxl/open_manipulator_x
+	url = https://github.com/husarion/open_manipulator_x.git
+	branch = humble
+[submodule "src/perception/yolo_ros"]
+	path = src/perception/yolo_ros
+	url = https://github.com/mgonzs13/yolo_ros.git
+[submodule "src/perception/rplidar_ros"]
+	path = src/perception/rplidar_ros
+	url = https://github.com/Slamtec/rplidar_ros.git
+	branch = ros2

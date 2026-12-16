@@ -1,0 +1,367 @@
+{
+  "configById": {
+    "3D!8fk00c": {
+      "cameraState": {
+        "distance": 4.07813651490973,
+        "perspective": true,
+        "phi": 63.614882956002084,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "targetOffset": [
+          0.07069823737667477,
+          -0.09501784595887264,
+          -2.029248292476834e-18
+        ],
+        "targetOrientation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "thetaOffset": 91.14121557083155,
+        "fovy": 45,
+        "near": 0.5,
+        "far": 5000
+      },
+      "followMode": "follow-pose",
+      "scene": {
+        "transforms": {
+          "showLabel": false
+        }
+      },
+      "transforms": {},
+      "topics": {
+        "/scan": {
+          "visible": true,
+          "colorField": "intensity",
+          "colorMode": "colormap",
+          "colorMap": "turbo",
+          "pointSize": 5
+        },
+        "/robot_description": {
+          "visible": true
+        },
+        "/safety_zone": {
+          "visible": true,
+          "lineWidth": 0.01
+        },
+        "/dbg_image": {
+          "visible": false
+        },
+        "/obstacle_detection_zone": {
+          "visible": true,
+          "lineWidth": 0.01
+        },
+        "/safety_stop_zone": {
+          "visible": true,
+          "lineWidth": 0.01
+        },
+        "/oak/stereo/image_raw": {
+          "visible": false,
+          "frameLocked": true,
+          "cameraInfoTopic": "/oak/stereo/camera_info",
+          "distance": 1,
+          "planarProjectionFactor": 0,
+          "renderMode": "default",
+          "projectionFrameId": "base_link",
+          "color": "#ffffff",
+          "rectifyImage": true,
+          "pointSize": 1.5,
+          "syncModeEnabled": false
+        },
+        "/oak/rgb/image_raw": {
+          "visible": true,
+          "frameLocked": true,
+          "cameraInfoTopic": "/oak/rgb/camera_info",
+          "distance": 1,
+          "planarProjectionFactor": 0,
+          "renderMode": "default",
+          "projectionFrameId": "base_link",
+          "color": "#ffffff",
+          "rectifyImage": true,
+          "pointSize": 1.5,
+          "syncModeEnabled": false
+        },
+        "/yolo/dgb_kp_markers": {
+          "visible": false
+        },
+        "/yolo/dgb_bb_markers": {
+          "visible": false
+        }
+      },
+      "layers": {
+        "grid": {
+          "visible": true,
+          "drawBehind": false,
+          "instanceId": "819fb63b-c8f4-4284-92c1-00992332127e",
+          "layerId": "foxglove.Grid",
+          "size": 10,
+          "divisions": 10,
+          "lineWidth": 1,
+          "color": "#248eff",
+          "position": [
+            0,
+            0,
+            0
+          ],
+          "rotation": [
+            0,
+            0,
+            0
+          ]
+        }
+      },
+      "publish": {
+        "type": "point",
+        "poseTopic": "/move_base_simple/goal",
+        "pointTopic": "/clicked_point",
+        "poseEstimateTopic": "/initialpose",
+        "poseEstimateXDeviation": 0.5,
+        "poseEstimateYDeviation": 0.5,
+        "poseEstimateThetaDeviation": 0.26179939
+      },
+      "synchronize": false,
+      "imageMode": {},
+      "followTf": "base_link"
+    },
+    "Image!41blyee": {
+      "cameraState": {
+        "distance": 20,
+        "perspective": true,
+        "phi": 60,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "targetOffset": [
+          0,
+          0,
+          0
+        ],
+        "targetOrientation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "thetaOffset": 60,
+        "fovy": 45,
+        "near": 0.5,
+        "far": 5000
+      },
+      "followMode": "follow-pose",
+      "scene": {},
+      "transforms": {},
+      "topics": {
+        "/robot_description": {
+          "visible": false
+        }
+      },
+      "layers": {},
+      "publish": {
+        "type": "point",
+        "poseTopic": "/move_base_simple/goal",
+        "pointTopic": "/clicked_point",
+        "poseEstimateTopic": "/initialpose",
+        "poseEstimateXDeviation": 0.5,
+        "poseEstimateYDeviation": 0.5,
+        "poseEstimateThetaDeviation": 0.26179939
+      },
+      "synchronize": false,
+      "imageMode": {
+        "imageTopic": "/dbg_image"
+      }
+    },
+    "Image!3htx4lq": {
+      "cameraState": {
+        "distance": 20,
+        "perspective": true,
+        "phi": 60,
+        "target": [
+          0,
+          0,
+          0
+        ],
+        "targetOffset": [
+          0,
+          0,
+          0
+        ],
+        "targetOrientation": [
+          0,
+          0,
+          0,
+          1
+        ],
+        "thetaOffset": 60,
+        "fovy": 45,
+        "near": 0.5,
+        "far": 5000
+      },
+      "followMode": "follow-pose",
+      "scene": {},
+      "transforms": {},
+      "topics": {
+        "/robot_description": {
+          "visible": false
+        }
+      },
+      "layers": {},
+      "publish": {
+        "type": "point",
+        "poseTopic": "/move_base_simple/goal",
+        "pointTopic": "/clicked_point",
+        "poseEstimateTopic": "/initialpose",
+        "poseEstimateXDeviation": 0.5,
+        "poseEstimateYDeviation": 0.5,
+        "poseEstimateThetaDeviation": 0.26179939
+      },
+      "synchronize": false,
+      "imageMode": {
+        "imageTopic": "/object_distance_debug"
+      }
+    },
+    "Plot!ukslyq": {
+      "paths": [
+        {
+          "timestampMethod": "publishTime",
+          "value": "/detections/distance.data",
+          "enabled": true,
+          "color": "#4e98e2",
+          "id": "664221e3-e9c1-4b7d-870f-b39c786ee08b",
+          "label": "Distance",
+          "lineSize": 1
+        }
+      ],
+      "showLegend": true
+    },
+    "RawMessages!30i25zs": {
+      "defaultExpanded": false,
+      "topicPath": "/filtered_detections"
+    },
+    "Publish!2xo49vt": {
+      "topicName": "/class_filter",
+      "datatype": "std_msgs/msg/String",
+      "value": "{\n  \"data\": \"suitcase\"\n}",
+      "foxglovePanelTitle": "Choose Class",
+      "buttonText": "Select Class"
+    },
+    "RawMessages!2pdr14f": {
+      "defaultExpanded": false,
+      "topicPath": "/go"
+    },
+    "button.Button!35xia0n": {
+      "outputMode": "publisher",
+      "name": "/go",
+      "buttonMode": "toggle",
+      "activeColor": "#ef4444",
+      "inactiveColor": "#10b981",
+      "activeText": "Stop",
+      "inactiveText": "Go",
+      "foxglovePanelTitle": "GO"
+    },
+    "button.Button!w6aufo": {
+      "outputMode": "publisher",
+      "name": "/user_button",
+      "buttonMode": "toggle",
+      "activeColor": "#10B981",
+      "inactiveColor": "#EF4444",
+      "activeText": "Engaged",
+      "inactiveText": "Release",
+      "foxglovePanelTitle": "E Stop"
+    },
+    "RawMessages!1ctdlwf": {
+      "defaultExpanded": false,
+      "topicPath": "/oak/rgb/image_raw"
+    },
+    "RawMessages!3z9i7sb": {
+      "expansion": {
+        "0~detections": "c"
+      },
+      "defaultExpanded": true,
+      "topicPath": "/detections"
+    },
+    "RosOut!1y4cto": {
+      "minLogLevel": 1,
+      "preload": true,
+      "searchTerms": [],
+      "nameFilter": {},
+      "fontSize": 12,
+      "showLevel": true,
+      "showDate": true,
+      "showTime": true,
+      "showTimezone": true,
+      "showName": true,
+      "showSourceLocation": false
+    },
+    "Tab!354kn2t": {
+      "activeTabIdx": 0,
+      "tabs": [
+        {
+          "title": "3D + Camera View",
+          "layout": {
+            "first": "3D!8fk00c",
+            "second": {
+              "first": "Image!41blyee",
+              "second": "Image!3htx4lq",
+              "direction": "column"
+            },
+            "direction": "row",
+            "splitPercentage": 44.75587703435805
+          }
+        },
+        {
+          "title": "Data Visuaization",
+          "layout": {
+            "first": {
+              "first": "Plot!ukslyq",
+              "second": "RawMessages!30i25zs",
+              "direction": "row"
+            },
+            "second": {
+              "first": "Publish!2xo49vt",
+              "second": {
+                "first": {
+                  "first": "RawMessages!2pdr14f",
+                  "second": "button.Button!35xia0n",
+                  "direction": "column"
+                },
+                "second": "button.Button!w6aufo",
+                "direction": "row",
+                "splitPercentage": 46.05263157894737
+              },
+              "direction": "row",
+              "splitPercentage": 31.345980126467932
+            },
+            "direction": "column",
+            "splitPercentage": 53.58744394618834
+          }
+        },
+        {
+          "title": "Raw Msg",
+          "layout": {
+            "first": {
+              "first": "RawMessages!1ctdlwf",
+              "second": "RawMessages!3z9i7sb",
+              "direction": "column",
+              "splitPercentage": 31.053811659192824
+            },
+            "second": "RosOut!1y4cto",
+            "direction": "row",
+            "splitPercentage": 41.509433962264154
+          }
+        }
+      ]
+    }
+  },
+  "globalVariables": {},
+  "userNodes": {},
+  "playbackConfig": {
+    "speed": 1
+  },
+  "layout": "Tab!354kn2t"
+}

@@ -1,0 +1,30 @@
+{
+  "configurations": [
+    {
+      "browse": {
+        "databaseFilename": "${default}",
+        "limitSymbolsToIncludedHeaders": false
+      },
+      "includePath": [
+        "/workspaces/isaac_ros-dev/install/isaac_ros_nitros_bridge_interfaces/include/**",
+        "/workspaces/isaac_ros-dev/install/isaac_ros_tensor_list_interfaces/include/**",
+        "/workspaces/isaac_ros-dev/install/isaac_ros_pointcloud_interfaces/include/**",
+        "/workspaces/isaac_ros-dev/install/isaac_ros_nova_interfaces/include/**",
+        "/workspaces/isaac_ros-dev/install/isaac_ros_common/include/**",
+        "/workspaces/isaac_ros-dev/install/isaac_ros_bi3d_interfaces/include/**",
+        "/workspaces/isaac_ros-dev/install/isaac_ros_apriltag_interfaces/include/**",
+        "/workspaces/isaac_ros-dev/install/isaac_common/include/**",
+        "/opt/ros/humble/include/**",
+        "/workspaces/isaac_ros-dev/src/isaac_ros_common/isaac_common/include/**",
+        "/workspaces/isaac_ros-dev/src/isaac_ros_common/isaac_ros_common/include/**",
+        "/usr/include/**"
+      ],
+      "name": "ROS",
+      "intelliSenseMode": "gcc-x64",
+      "compilerPath": "/usr/bin/gcc",
+      "cStandard": "gnu11",
+      "cppStandard": "c++14"
+    }
+  ],
+  "version": 4
+}

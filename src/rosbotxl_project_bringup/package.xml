@@ -1,0 +1,30 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>rosbotxl_project_bringup</name>
+  <version>0.0.0</version>
+  <description>TODO: Package description</description>
+  <maintainer email="jemish@todo.todo">jemish</maintainer>
+  <license>TODO: License declaration</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>rosbot_bringup</depend>
+  <depend>perception_bringup</depend>
+  <depend>robot_controller</depend>
+  <depend>rosbot_gazebo</depend>
+  <depend>husarion_gz_worlds</depend>
+  <depend>rosbot_description</depend>
+  <depend>rosbot_controller</depend>
+  <depend>rosbot_joy</depend>
+  <depend>rosbot_localization</depend>
+  <depend>micro_ros_agent</depend>
+  <depend>rosbot_hardware_interfaces</depend>
+
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

@@ -1,0 +1,25 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>perception_bringup</name>
+  <version>1.0.0</version>
+  <description>Wrapper package for perception nodes</description>
+  <maintainer email="jeg7076@thi.de">Jemish Ghoghari</maintainer>
+  <license>TODO: License declaration</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <depend>yolo_bringup</depend>
+  <depend>yolo_class_filter</depend>
+  <depend>obstacle_detector</depend>
+  <depend>safety_stop</depend>
+  <depend>distance_estimator</depend>
+  <depend>rplidar_ros</depend>
+
+  <test_depend>ament_lint_auto</test_depend>
+  <test_depend>ament_lint_common</test_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
